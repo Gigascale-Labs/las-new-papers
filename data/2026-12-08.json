@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-12T00:40:46+00:00",
+  "generated_at": "2026-12-12T23:15:50+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -32,9 +32,9 @@
   "counts": {
     "fetched": 427,
     "unseen": 419,
-    "screened": 235,
-    "relevant": 13,
-    "kept": 13,
+    "screened": 236,
+    "relevant": 14,
+    "kept": 14,
     "anchors": 20
   },
   "papers": [
@@ -437,6 +437,55 @@
       "novelty": null,
       "one_sentence": "",
       "screen_reason": "Population protocol with dynamic agent count, adversarial additions/removals, convergence dynamics.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.12810",
+      "title": "OPERA Technical Report",
+      "abstract": "Industrial recommendation feeds serving tens of millions of daily active users interleave heterogeneous content (product videos, short dramas, live streams, and ads) on one page. Conventional cascades decouple fine ranking from cross-source blending, redundantly re-scoring retained candidates across isolated pipelines while limiting re-ranking to a few dozen items per request. We present OPERA (One-Pass Estimation for Ranking and Allocation of Heterogeneous Content), a production redesign that unifies pointwise prediction vertically across stages and horizontally across content types while decoupling shared estimation from business-specific allocation. OPERA (1) unifies event tracking, labels, and multi-task scoring in a shared model (Overture) with sample-type-aware feature masking; (2) validates cross-stage agreement via production replay before merging fine ranking and blending into one-pass serving, while relocating position-dependent policies to the served order; and (3) reinvests the reclaimed latency into business-specific delivery channels and type-based slot reservation for heuristic and generative sequence generation, scaling re-ranking roughly eightfold to hundreds of candidates with minimal net latency overhead. Deployed across our video feed in 2025-2026, a joint A/B test lifted effective consumption PV by 13.36% and item-page views (IPV) by 12.01%, alongside higher order and add-to-cart counts; on an evaluated traffic subset, page-level diversity satisfaction rose by 26.12 percentage points over the legacy baseline. Pool-size studies show that candidate-pool scaling depends on aligned allocation rules and fusion weights, while exposure guardrails govern the production operating point. Extending this design to a purchase-oriented feed via service colocation scaled re-ranking to roughly a thousand candidates, lifting attributed orders and transaction value.",
+      "authors": [
+        "Ge Fan",
+        "Chenyi Wang",
+        "Sitong Lu",
+        "Xinran Fan",
+        "Kai Meng",
+        "Cong Luo",
+        "Xinao Wang",
+        "Huabin Chen",
+        "Shuyan Liu",
+        "Huiping Chu",
+        "Jialin Liu",
+        "Minxuan Wu",
+        "Xuwen Wang",
+        "Weimin Li",
+        "Yuanxi Ma",
+        "Fangmei Zhu",
+        "Jinguo Gao",
+        "Nan Zhao",
+        "Yang Fu",
+        "Han Zhu",
+        "Bo Zheng"
+      ],
+      "published": "2026-12-08T09:32:33Z",
+      "updated": "2026-12-08T09:32:33Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.12810",
+      "similarity": 0.9003,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 119,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Recommendation feed system serving millions with heterogeneous content allocation and feedback loops at population scale.",
       "open_questions": [],
       "canon": {},
       "suspicious_markers": []
@@ -6707,17 +6756,42 @@
       "novelty": null,
       "one_sentence": "",
       "kept": false
+    },
+    {
+      "arxiv_id": "2612.14033",
+      "title": "Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations",
+      "authors": [
+        "Cristian Diaz-Garces",
+        "David Romo-Bucheli"
+      ],
+      "published": "2026-12-08T22:10:35Z",
+      "updated": "2026-12-10T13:43:07Z",
+      "url": "https://arxiv.org/abs/2612.14033",
+      "similarity": 0.8856,
+      "nearest_anchor_id": "2409.10568",
+      "nearest_anchor_title": "On the limits of agency in agent-based models",
+      "similarity_rank": 200,
+      "relevant": null,
+      "screen_reason": "",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
     }
   ],
   "problems": [
+    "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 7/8 failed (25 paper(s) unscreened): call 1.7 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
     "no judgements returned; falling back to the screen's verdicts",
-    "2612.13804: question extraction failed (call 3 (2612.13804): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.12828: question extraction failed (call 3 (2612.12828): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
+    "2612.12810: question extraction failed (call 3 (2612.12810): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
   ],
   "failed": [
-    "the judging call returned nothing for 2 paper(s); sent the screen's picks unranked",
-    "every question call failed; 2 paper(s) sent without questions"
+    "the judging call returned nothing for 1 paper(s); sent the screen's picks unranked",
+    "every question call failed; 1 paper(s) sent without questions"
   ],
   "guard": {
     "lakera_enabled": false,

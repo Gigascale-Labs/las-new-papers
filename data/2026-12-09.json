@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-12T00:45:11+00:00",
+  "generated_at": "2026-12-12T23:19:18+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -32,9 +32,9 @@
   "counts": {
     "fetched": 435,
     "unseen": 425,
-    "screened": 230,
+    "screened": 231,
     "relevant": 27,
-    "kept": 18,
+    "kept": 22,
     "anchors": 20
   },
   "papers": [
@@ -595,6 +595,132 @@
       "novelty": null,
       "one_sentence": "",
       "screen_reason": "Network analysis of LLM data supply chains; shared dependencies, concentration risks, geopolitical structure, regulatory implications.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.15466",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "abstract": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which detects potential hacks by measuring their transferability across diverse tasks. It is motivated by two observations: reusing an exploit may require less intelligence than discovering it, and exploits of a shared verifier may transfer across unrelated problems. Using mathematics as a test bed, we ask weaker models to learn from a candidate proof and transfer its techniques to diverse hard problems beyond their problem-solving capabilities. Anomalous verifier acceptance suggests that an exploit, rather than mathematical insight, has transferred. A single hacked ``proof'' enables weaker models to fool the verifier on hard problems they cannot solve independently, whereas correct-proof demonstrations do not. Agent swarms further amplify this effect: a hack discovered by one agent can rapidly spread to agents working on different problems. These findings suggest a new approach to auditing superhuman intelligence: rather than asking AI judges to identify hacks, measure the consequences of their transfer. The contagious nature that makes hacks dangerous also makes them detectable.",
+      "authors": [
+        "Hongzhou Lin",
+        "Mikhail Belkin"
+      ],
+      "published": "2026-12-09T18:50:10Z",
+      "updated": "2026-12-09T18:50:10Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.15466",
+      "similarity": 0.9236,
+      "nearest_anchor_id": "2512.16856",
+      "nearest_anchor_title": "Distributional AGI Safety",
+      "similarity_rank": 16,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Studies how exploits spread across agent swarms; population-level contagion failure mode.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.15240",
+      "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+      "abstract": "Governments are under pressure to set policy on AI and jobs, as use of frontier AI has grown rapidly in the few years since these systems became widely available. Anthropic, OpenAI, Microsoft, and Google have begun to analyze and publish findings from usage data: anonymized records of what people ask AI systems to do. A review finds these studies promising, but identifies eight limitations that currently restrict how reliably their findings can inform policy, the most important being the lack of comparability across platforms and the inability to combine their statistics. Two are mainly reporting problems, which a common reporting standard could largely address, and six are mainly measurement problems, which a standard can only contain: progress on them requires further research and external data. We propose a framework of two reporting tiers: public releases based on shared definitions and comparable across developers, which would measure adoption and what AI is used for, and a controlled-access tier, which would give accredited researchers much more detailed tables and could link usage to job postings, official statistics, and confidential employment records, supporting research on the measurement problems. We then survey the roles that developers, cloud intermediaries, statistical agencies, and international organizations could play, and the safeguards needed for evidence produced by commercial actors. The framework would support national efforts to build evidence on AI and jobs. The World Bank, the IMF, the OECD, and technology companies are now developing a Global AI Adoption Index, and the framework indicates what the Index would need to collect to serve labor market research.",
+      "authors": [
+        "Matthew Sharp",
+        "Ole Teutloff",
+        "Bharat Chandar",
+        "Mateo Petel",
+        "Rishi Bommasani"
+      ],
+      "published": "2026-12-09T16:22:21Z",
+      "updated": "2026-12-09T16:22:21Z",
+      "categories": [
+        "cs.CY",
+        "econ.GN"
+      ],
+      "url": "https://arxiv.org/abs/2612.15240",
+      "similarity": 0.9231,
+      "nearest_anchor_id": "2501.16946",
+      "nearest_anchor_title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+      "similarity_rank": 17,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Framework for population-level AI usage measurement and labor policy research.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.15333",
+      "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+      "abstract": "LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (multiplicity paralysis). We compare a statistician prompt, stratified statistics, and SignalGuard, a ledger that counts every hypothesis the database evaluates and certifies findings against the correlation-adjusted breadth of the search. In two pre-registered studies (328 sessions, four frontier models) on synthetic credit warehouses with known ground truth, unassisted agents reported spurious subgroups in 18 of 28 null-warehouse sessions, against 0 of 28 for both SignalGuard and a prompted statistician (one-sided Fisher p = 6.2e-8); the statistician recovered 13.9% of planted signals, SignalGuard 55.6%. The safety gap replicated on new seeds (21 vs. 4 of 28; p = 4.6e-6). A statistician with a Benjamini-Hochberg procedure and the same statistics but no ledger was about as safe (6 of 28) and recovered more signals (69.4% vs. 57.2%). A third pre-registered study ran both protocols with two local open-weight models (656 sessions). Unassisted agents reported noise in 111 of 112 null sessions; for the primary model, Gemma 4 31B, SignalGuard reduced this to 4 and 5 of 28. It was safer than a statistician with the same statistics (5 vs. 15 of 28; Holm p = 0.017), though the arms also differ in prompt, and no safer than a prompted statistician under the Study 1 protocol (4 vs. 4 of 28). Amnesia was robust across models and studies; paralysis depended on model and prompt. For the frontier models, most protection came from a procedural prompt with correctly stratified statistics, and the pre-registered tests did not show added value from session-level accounting.",
+      "authors": [
+        "Peter S. Eldridge",
+        "Mateusz Faltyn",
+        "Minh Nguyen"
+      ],
+      "published": "2026-12-09T17:19:37Z",
+      "updated": "2026-12-09T17:19:37Z",
+      "categories": [
+        "cs.AI",
+        "cs.DB"
+      ],
+      "url": "https://arxiv.org/abs/2612.15333",
+      "similarity": 0.9136,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 45,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Studies how multiple agents exploring hypotheses collectively find spurious patterns; systemic failure mode and intervention design.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.14348",
+      "title": "Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer",
+      "abstract": "Multi-agent robot soccer is a challenging mixed cooperative-competitive game, combining long-horizon decision making, complex physical interactions, and complex coordination strategies. Such a setting exhibits substantial non-transitivity, making population-based training a promising approach for effective multi-agent reinforcement learning (MARL). Fictitious Cross-Play (FXP) combines continuous policy learning with counter-policy training to overcome suboptimal team strategies in methods based on self-play (SP) while alleviating the high cost of iteratively training best responses (BRs). However, in robot soccer, with its high-dimensional control and large joint action spaces, we observe that FXP can stagnate in overly conservative play, while growing populations incur increasing evaluation costs. We propose FXP*, a variant of FXP with balanced population evolution that combines empirical dominance pruning with an additive sampling floor to maintain exposure to moderately challenging opponents that can provide useful training signals while reducing payoff evaluation costs. We further introduce causal message aggregation (CMA) to leverage teammate information for better team performance. The framework is instantiated with a hierarchical policy that combines high-level teamplay with pretrained low-level skills. We evaluate the proposed method in wheeled robot soccer, where it outperforms all compared methods in direct competition, with ablation studies supporting the contribution of each component. We further demonstrate teamplay with mid-sized and small-sized humanoids up to 3v3 matches, where the learned policies exhibit emergent coordination behaviours including passing, division of labour, and tactical off-ball movement. More complex teamplay behaviours are showcased on our project page: https://aplumcat.github.io/balanced-population-evolution-website/",
+      "authors": [
+        "Jiayi Zhao",
+        "Haitong He",
+        "Kangyu Huang",
+        "Pucheng Shao",
+        "Wenzheng Peng",
+        "Jianfeng Liao",
+        "Zhongyu Li",
+        "Zike Yan"
+      ],
+      "published": "2026-12-09T05:09:18Z",
+      "updated": "2026-12-10T09:40:49Z",
+      "categories": [
+        "cs.RO",
+        "cs.MA"
+      ],
+      "url": "https://arxiv.org/abs/2612.14348",
+      "similarity": 0.9081,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 71,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Population-based MARL with fictitious cross-play; emergent teamplay and coordination in multi-agent soccer.",
       "open_questions": [],
       "canon": {},
       "suspicious_markers": []
@@ -6530,23 +6656,59 @@
       "novelty": null,
       "one_sentence": "",
       "kept": false
+    },
+    {
+      "arxiv_id": "2612.15807",
+      "title": "Performant Generative AI with Quantum Priors",
+      "authors": [
+        "Ian Lu",
+        "J. Quetzalcóatl Toledo-Marín",
+        "Vladimir Vargas-Calderón",
+        "Anahita Mansouri Bigvand",
+        "Jack Raymond",
+        "Mahdieh Malekian",
+        "Pau Farré",
+        "Steve Sidhu",
+        "Geoffrey Fox",
+        "Karsten Kreis",
+        "Rishit Sheth",
+        "Firas Hamze",
+        "Kevin Chern",
+        "Mohammad Amin"
+      ],
+      "published": "2026-12-09T21:26:43Z",
+      "updated": "2026-12-09T21:26:43Z",
+      "url": "https://arxiv.org/abs/2612.15807",
+      "similarity": 0.8842,
+      "nearest_anchor_id": "2503.13395",
+      "nearest_anchor_title": "Causal Emergence 2.0: Quantifying emergent complexity",
+      "similarity_rank": 194,
+      "relevant": null,
+      "screen_reason": "",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
     }
   ],
   "problems": [
+    "screening batch 4/8 failed (25 paper(s) unscreened): call 1.4 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 5/8 failed (25 paper(s) unscreened): call 1.5 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 7/8 failed (25 paper(s) unscreened): call 1.7 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
     "no judgements returned; falling back to the screen's verdicts",
-    "2612.15861: question extraction failed (call 3 (2612.15861): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15701: question extraction failed (call 3 (2612.15701): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15389: question extraction failed (call 3 (2612.15389): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15899: question extraction failed (call 3 (2612.15899): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15892: question extraction failed (call 3 (2612.15892): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15329: question extraction failed (call 3 (2612.15329): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.14653: question extraction failed (call 3 (2612.14653): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15301: question extraction failed (call 3 (2612.15301): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
+    "2612.15466: question extraction failed (call 3 (2612.15466): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.15240: question extraction failed (call 3 (2612.15240): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.15333: question extraction failed (call 3 (2612.15333): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.14348: question extraction failed (call 3 (2612.14348): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
   ],
   "failed": [
-    "the judging call returned nothing for 8 paper(s); sent the screen's picks unranked",
-    "every question call failed; 8 paper(s) sent without questions"
+    "the judging call returned nothing for 4 paper(s); sent the screen's picks unranked",
+    "every question call failed; 4 paper(s) sent without questions"
   ],
   "guard": {
     "lakera_enabled": false,
