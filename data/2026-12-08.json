@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-11T00:27:45+00:00",
+  "generated_at": "2026-12-12T00:40:46+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -30,11 +30,11 @@
     "anchor_count": 20
   },
   "counts": {
-    "fetched": 423,
+    "fetched": 427,
     "unseen": 419,
-    "screened": 234,
+    "screened": 235,
     "relevant": 13,
-    "kept": 11,
+    "kept": 13,
     "anchors": 20
   },
   "papers": [
@@ -381,6 +381,62 @@
       "novelty": null,
       "one_sentence": "",
       "screen_reason": "Dynamic macro model of AI adoption effects on emissions and optimal carbon pricing. Population-scale economic analysis.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.13804",
+      "title": "A Comment on \"Revision Games\" by Kamada and Kandori",
+      "abstract": "Kamada and Kandori (2020) establish the finite-time condition (FTC) as a necessary and sufficient condition for cooperation in revision games under Assumptions A1-A6. We provide a counterexample to this result, showing that FTC alone is not sufficient for cooperation. We then derive a general characterization of the possibility of cooperation under Assumptions A1-A4 alone. As a corollary, we show that under A1-A6, cooperation is sustainable if and only if FTC holds and the maximal deviation gain is right-continuous at the Nash action. Finally, we discuss new economic implications of our generalized characterization.",
+      "authors": [
+        "Sho Mikami"
+      ],
+      "published": "2026-12-08T17:00:57Z",
+      "updated": "2026-12-08T17:00:57Z",
+      "categories": [
+        "econ.TH"
+      ],
+      "url": "https://arxiv.org/abs/2612.13804",
+      "similarity": 0.9174,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 41,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Game-theoretic analysis of cooperation and strategic interaction in multi-agent systems.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.12828",
+      "title": "Time-optimal dynamic exact size counting in population protocols",
+      "abstract": "The population protocol model describes a network of anonymous agents that interact asynchronously in pairs chosen at random. We show an algorithm for the dynamic exact size counting problem: counting the exact number of agents while an adversary can at any time add or remove any number of agents. After a change resulting in population size $n$, with high probability (WHP) each agent must \"quickly\" compute $n$ (how quickly is called the convergence time) and keep it as its output for as long as possible (the holding time). Our protocol has expected convergence time $O(\\log n)$, regardless of the initial states of the agents, and expected holding time polynomial in $n$. WHP, it uses $O(\\log n+\\log m)$ bits of memory per agent, where $m$ is the largest population size that any agent's output claims at the time of the change (e.g., the previous population size, if it was computed). We also show that its holding time (up to the constant in the exponent) and memory usage are optimal, even for protocols that only approximate the population size within a polynomial factor (arXiv:2202.12864, arXiv:2405.05137): if a protocol's expected convergence time on some fixed population size $k$ is at most $T$, then its expected holding time on population size $n$ is at most $n^{2kT+1}$, and it needs $Ω(\\log n / 2^{O(kT)})$ bits of memory per agent. For our protocol, $T$ is a constant, because its expected convergence time depends only on the current population size. Finally, we point out two drawbacks of the space complexity definition used in previous work, which measures memory by the largest integer initially stored: it lets a protocol keep that much memory after converging, and it can reward a less compact encoding of the agents' fields. We propose a definition based instead on the population sizes that the agents' outputs claim; our protocol is asymptotically optimal under both.",
+      "authors": [
+        "Zachary Graeber",
+        "David Doty"
+      ],
+      "published": "2026-12-08T09:50:54Z",
+      "updated": "2026-12-08T09:50:54Z",
+      "categories": [
+        "cs.DC",
+        "cs.CC"
+      ],
+      "url": "https://arxiv.org/abs/2612.12828",
+      "similarity": 0.8857,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 200,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Population protocol with dynamic agent count, adversarial additions/removals, convergence dynamics.",
       "open_questions": [],
       "canon": {},
       "suspicious_markers": []
@@ -6620,23 +6676,48 @@
       "novelty": null,
       "one_sentence": "",
       "kept": false
+    },
+    {
+      "arxiv_id": "2612.15599",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "authors": [
+        "Nicole Meister",
+        "Hannah Cha",
+        "Mohammed Alsobay",
+        "Alexandra Chouldechova",
+        "P. Alex Dow",
+        "Carlos Guestrin",
+        "Jennifer Wortman Vaughan",
+        "Hanna Wallach",
+        "Tatsunori Hashimoto",
+        "Solon Barocas"
+      ],
+      "published": "2026-12-08T18:54:10Z",
+      "updated": "2026-12-08T18:54:10Z",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "similarity": 0.9287,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 16,
+      "relevant": false,
+      "screen_reason": "Evaluation design methodology for single-model bias assessment; not population effects.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
     }
   ],
   "problems": [
-    "screening batch 4/8 returned no verdict for 1 paper(s): 2612.12986",
-    "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
     "no judgements returned; falling back to the screen's verdicts",
-    "2612.12732: question extraction failed (call 3 (2612.12732): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.12681: question extraction failed (call 3 (2612.12681): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.12320: question extraction failed (call 3 (2612.12320): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.14106: question extraction failed (call 3 (2612.14106): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.12278: question extraction failed (call 3 (2612.12278): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.13278: question extraction failed (call 3 (2612.13278): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.13560: question extraction failed (call 3 (2612.13560): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)"
+    "2612.13804: question extraction failed (call 3 (2612.13804): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.12828: question extraction failed (call 3 (2612.12828): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
   ],
   "failed": [
-    "the judging call returned nothing for 7 paper(s); sent the screen's picks unranked",
-    "every question call failed; 7 paper(s) sent without questions"
+    "the judging call returned nothing for 2 paper(s); sent the screen's picks unranked",
+    "every question call failed; 2 paper(s) sent without questions"
   ],
   "guard": {
     "lakera_enabled": false,
