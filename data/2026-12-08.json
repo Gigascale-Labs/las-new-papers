@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-12T23:15:50+00:00",
+  "generated_at": "2026-12-13T22:59:53+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -33,8 +33,8 @@
     "fetched": 427,
     "unseen": 419,
     "screened": 236,
-    "relevant": 14,
-    "kept": 14,
+    "relevant": 22,
+    "kept": 22,
     "anchors": 20
   },
   "papers": [
@@ -486,6 +486,267 @@
       "novelty": null,
       "one_sentence": "",
       "screen_reason": "Recommendation feed system serving millions with heterogeneous content allocation and feedback loops at population scale.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.12613",
+      "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation",
+      "abstract": "LLM-agent social simulations reenact interaction because the underlying human process is social, but reproducing a social process does not show that the interaction itself is predictively necessary: explicit rollout may add useful signal, merely consume computation, or induce unnecessary prediction changes. We study this using DEBATE, a benchmark in which four people report private opinions, discuss a topic over three rounds, and report their opinions again. We compare six prediction conditions around three questions. First, how much can be predicted without interaction? Initial Persistence and One-shot Independent provide low-compute initial-state references. Second, does explicit rollout add value beyond extra computation or socially structured exposure? Compute-matched Independent (CMI), Placebo Interaction, and Synthetic Interaction share the same model-compute schedule, using private reflection, non-contingent playback, and reciprocal focal-agent interaction, respectively. Third, does observed human interaction contain predictive signal that synthetic rollout fails to recover? Human Trace conditions the endpoint predictor on the participant's actual discussion history. Predictive validity is measured primarily by mean absolute error (MAE). Synthetic improves MAE over CMI but shows no detectable advantage over Placebo, while Human Trace outperforms Synthetic. We then examine when interaction warrants an update. Observed human interaction helps identify genuine changes, including their direction, but also brings more unnecessary updates for stable endpoints; Human Trace shows no detectable aggregate MAE improvement over One-shot. Update selection is thus the key challenge: interaction is predictively useful only when the model can distinguish evidence that warrants revision from evidence that should leave its prediction unchanged.",
+      "authors": [
+        "Wanying He",
+        "Zhentao Li",
+        "Chenying Lin",
+        "Shengxin Xiao",
+        "Min Peng"
+      ],
+      "published": "2026-12-08T07:21:15Z",
+      "updated": "2026-12-08T07:21:15Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.12613",
+      "similarity": 0.9457,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 2,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Studies observability of multi-agent social simulations and predictive value of agent interaction.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.13673",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "abstract": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "published": "2026-12-08T18:53:15Z",
+      "updated": "2026-12-08T18:53:15Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.13673",
+      "similarity": 0.9429,
+      "nearest_anchor_id": "2605.24413",
+      "nearest_anchor_title": "Habermolt: Delegating Deliberation to AI Representatives",
+      "similarity_rank": 3,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Measures agent persuasion and negotiation outcomes at scale; relevant to population-level observability.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.12514",
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "abstract": "In multi-agent systems using large language models (LLMs), errors can propagate between agents, making the responsible agent and decisive error step harder to identify. Existing approaches include direct LLM analysis and agentic investigation. Direct analysis may overlook execution context, while agentic investigation needs failure-specific knowledge to select and interpret evidence. To meet this need, experiential learning can derive guidance from past investigations. However, applying it to failure attribution poses two challenges---assessing whether attribution reasoning is sound and identifying how evidence resolves earlier responsibility questions. We propose LEAF (Learning from Evolving Analyses of Failures), which learns reusable attribution guidance from how responsibility judgments and their supporting reasoning evolve through evidence-based review. LEAF compares initial and reviewed analyses to derive experience even when attribution is unchanged. It checks this experience against source cases before generalizing it for new investigations. With two LLMs on TraceElephant and Who&When, LEAF achieves the highest exact step-level and joint attribution accuracy among compared methods, exceeding the experience-learning baseline by 1.54-7.27 pp on both metrics. In an ablation, LEAF achieves higher joint accuracy by comparing analyses than by learning from reviewed analyses alone.",
+      "authors": [
+        "Hongan Li",
+        "Guoqing Xia",
+        "Lipeng Ma",
+        "Bin Liang",
+        "Sihang Jiang",
+        "Yanghua Xiao",
+        "Bo Xu"
+      ],
+      "published": "2026-12-08T05:41:07Z",
+      "updated": "2026-12-08T05:41:07Z",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "url": "https://arxiv.org/abs/2612.12514",
+      "similarity": 0.9426,
+      "nearest_anchor_id": "2512.02682",
+      "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+      "similarity_rank": 4,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Addresses error propagation and attribution in multi-agent LLM systems; systemic failure mode.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.13974",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "abstract": "When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative: provenance-guided verification path selection. Rather than running a static suite of checkers, our system dynamically selects an optimal second check based on the execution trace and lineage of the primary agent's first attempt. In this paper, we formalize this framework as a cost-sensitive decision problem and present a registered-report-style protocol accompanied by a rigorous pipeline validation simulation. While a simulation cannot replace empirical evaluation, it serves to map the theoretical bounds, calculate statistical power, and identify the break-even trace selector fidelity (79.0%) below which trace routing underperforms simpler metadata heuristics. We outline an exact statistical plan using binomial sign tests and Wilcoxon signed-rank tests, detail an experimental design that isolates escalation from routing, and predefine failure diagnostics to handle negative or inconclusive outcomes.",
+      "authors": [
+        "Parag Paul",
+        "Saurabh Sarkar",
+        "Avinash Anand",
+        "Eugene Cheng"
+      ],
+      "published": "2026-12-08T21:01:45Z",
+      "updated": "2026-12-08T21:01:45Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.13974",
+      "similarity": 0.932,
+      "nearest_anchor_id": "2512.16856",
+      "nearest_anchor_title": "Distributional AGI Safety",
+      "similarity_rank": 11,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Multi-agent verification panel design; addresses coordination and shared blindness in populations.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.15599",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "abstract": "Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers to see how conclusions shift under the reasonable alternatives adopted in other papers. We find that results are remarkably fragile: a different design choice changes the conclusion from the reproduced evaluations as much as 81% of the time. However, this fragility is not always idiosyncratic. In some settings, we can train a model that predicts the result of unseen evaluation designs with a mean held-out predictive $R^2$ of 0.779, revealing that seemingly fragile evaluation results may still have a learnable structure. Overall, these findings suggest that even rigorous evaluations with reasonable design choices may provide surprisingly limited insight when considered in isolation. We therefore propose large-scale retrospective sensitivity analyses and predictive evaluations as new goals for the field.",
+      "authors": [
+        "Nicole Meister",
+        "Hannah Cha",
+        "Mohammed Alsobay",
+        "Alexandra Chouldechova",
+        "P. Alex Dow",
+        "Carlos Guestrin",
+        "Jennifer Wortman Vaughan",
+        "Hanna Wallach",
+        "Tatsunori Hashimoto",
+        "Solon Barocas"
+      ],
+      "published": "2026-12-08T18:54:10Z",
+      "updated": "2026-12-08T18:54:10Z",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.15599",
+      "similarity": 0.9287,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 16,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Studies how AI decisions affect populations (bias in hiring); population-scale observability.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.14080",
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "abstract": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared private preferences are profiled under the null, so concealment cannot register as deception. When evidence crosses the threshold the next action is blocked and the incident names the objective that best explains the conduct. On simulated tool-using agents GAIT keeps false alarms at 0.3% while catching 71% of misuse carried out through permitted calls, 100% of unrequested changes and 94% of misuse on unseen task types, where task-specific detectors miss it or exceed their budget; such detectors win in-distribution, and mid-session hijacks remain the weakest case (43%). In simulated negotiation GAIT comes within 1.4 points of a supervised classifier trained on labelled lies, without seeing any, and generalises to unseen lie types. Code, models and benchmarks are released.",
+      "authors": [
+        "Daniele Comi"
+      ],
+      "published": "2026-12-08T23:20:11Z",
+      "updated": "2026-12-10T05:44:18Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "url": "https://arxiv.org/abs/2612.14080",
+      "similarity": 0.9286,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 17,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Monitors and steers agents toward declared intent; relevant to population-level monitoring interventions.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.13402",
+      "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+      "abstract": "Voting, multi-agent discussion, and cheap-first cascades trade API cost for accuracy in large language model (LLM) applications. Prior comparisons count calls or tokens, or price errors only for model and cascade choice, yet a deployment pays both for API calls and for fixing remaining errors. We price both in US dollars on financial numerical question answering. Five LLMs answer 1,047 FinQA and 695 TAT-QA questions with single calls, three-sample voting, and two-round discussion, and we test agreement-gated cascades frozen on FinQA dev. Extra calls mainly help break ties: tie-fallback voting stays within about 1.0 point of its first draw, and discussion fixes wrong majorities on at most 1.6% of questions. Among questions with at least two valid wrong draws, 63.5-100% yield a majority for the same wrong answer. On FinQA, all three prespecified cascades capped at 30% of baseline cost fail the non-inferiority test with a 3-point margin under the primary and post-hoc scorers. Two pass a sensitivity check based on FinQA's execution metric. At $0.56 per error, one percentage point of accuracy is worth about five times the API savings of each cascade. For GLM plurality and discussion, FinQA break-even gains (0.14-0.65 points) are smaller than the estimated minimum detectable effects across both datasets (2.1-2.8 points).",
+      "authors": [
+        "Haoxuan Zhu",
+        "Guofeng He",
+        "Ruolin Peng",
+        "Ziyue Tang",
+        "Xuan Zhang",
+        "Yi Chang",
+        "Zhenkun Zhou"
+      ],
+      "published": "2026-12-08T15:50:18Z",
+      "updated": "2026-12-08T15:50:18Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.13402",
+      "similarity": 0.928,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 18,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Cost-benefit analysis of multi-agent voting and discussion; mechanism design for agent ensembles.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.12308",
+      "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+      "abstract": "AI evaluations increasingly inform model comparisons, deployment decisions, and governance, yet their scores are often interpreted without establishing how reliably they support those conclusions. We formulate evaluation reliability as a measurement problem and use Generalizability Theory to decompose variation into model signal and measurement error. We provide tooling to distinguish reliability for model comparisons from dependability of absolute performance on new, similar tasks, allowing practitioners to assess whether an evaluation can support an intended conclusion, how many tasks are needed, and whether additional effort should go toward more tasks, repeated runs, improved judging, or other evaluation conditions. Across 127 benchmarks, we find that reliability varies substantially with evaluation design and model population. In particular, reliability frequently declines as models improve and top-performing systems become more similar: among benchmarks with sufficient models, only 44% achieve $G\\geq0.9$ for comparisons among the top ten models. We also show that reliable aggregate rankings can provide much weaker evidence about performance over small numbers of future, similar tasks. Finally, we derive a signal-informed item selector for the many-item, few-model regime common in AI evaluation. When selecting only 10% of benchmark items using weaker models and applying them to stronger ones, it improves relative reliability over random selection in 46 of 51 settings, showing how evaluation cost can be reduced while preserving more reliable model comparisons.",
+      "authors": [
+        "Michael Hardy",
+        "Anka Reuel",
+        "Jodi M. Casabianca",
+        "Hansol Lee",
+        "Benjamin Domingue",
+        "Sanmi Koyejo",
+        "Mykel Kochenderfer"
+      ],
+      "published": "2026-12-08T01:41:08Z",
+      "updated": "2026-12-10T01:22:34Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.12308",
+      "similarity": 0.9249,
+      "nearest_anchor_id": "2604.10290",
+      "nearest_anchor_title": "AI Organizations are More Effective but Less Aligned than Individual Agents",
+      "similarity_rank": 23,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Measurement reliability framework for benchmarks; relevant to observability methodology and evaluation design.",
       "open_questions": [],
       "canon": {},
       "suspicious_markers": []
@@ -6782,16 +7043,27 @@
     }
   ],
   "problems": [
+    "screening batch 2/8 failed (25 paper(s) unscreened): call 1.2 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 3/8 failed (25 paper(s) unscreened): call 1.3 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 4/8 failed (25 paper(s) unscreened): call 1.4 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 5/8 failed (25 paper(s) unscreened): call 1.5 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "screening batch 7/8 failed (25 paper(s) unscreened): call 1.7 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
     "no judgements returned; falling back to the screen's verdicts",
-    "2612.12810: question extraction failed (call 3 (2612.12810): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
+    "2612.12613: question extraction failed (call 3 (2612.12613): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.13673: question extraction failed (call 3 (2612.13673): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.12514: question extraction failed (call 3 (2612.12514): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.13974: question extraction failed (call 3 (2612.13974): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.15599: question extraction failed (call 3 (2612.15599): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.14080: question extraction failed (call 3 (2612.14080): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.13402: question extraction failed (call 3 (2612.13402): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
+    "2612.12308: question extraction failed (call 3 (2612.12308): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
   ],
   "failed": [
-    "the judging call returned nothing for 1 paper(s); sent the screen's picks unranked",
-    "every question call failed; 1 paper(s) sent without questions"
+    "the judging call returned nothing for 8 paper(s); sent the screen's picks unranked",
+    "every question call failed; 8 paper(s) sent without questions"
   ],
   "guard": {
     "lakera_enabled": false,

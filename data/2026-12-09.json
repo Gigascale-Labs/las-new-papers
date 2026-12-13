@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-12T23:19:18+00:00",
+  "generated_at": "2026-12-13T23:04:40+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -34,7 +34,7 @@
     "unseen": 425,
     "screened": 231,
     "relevant": 27,
-    "kept": 22,
+    "kept": 23,
     "anchors": 20
   },
   "papers": [
@@ -721,6 +721,33 @@
       "novelty": null,
       "one_sentence": "",
       "screen_reason": "Population-based MARL with fictitious cross-play; emergent teamplay and coordination in multi-agent soccer.",
+      "open_questions": [],
+      "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.14393",
+      "title": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
+      "abstract": "Adaptive control in multi-agent domains faces a fundamental design choice: whether to switch policies mid-episode for rapid tactical responsiveness, or between episodes in a repeated match once full-trajectory evidence is available. Switching mid-episode is notoriously brittle when candidate policies maintain private temporal state and early sensor histories remain ambiguous. We present a paired study of both temporal boundaries in a partially observed beyond-visual-range (BVR) air-combat simulator, where engagements couple radar tracking, missile employment, and defensive maneuvering. For within-episode adaptation, we distill learned and scripted policies into timed hierarchical finite-state machines (T-HFSMs) bound by an explicit shared state contract, enabling state-preserving handoffs governed by a causal sequence router and an out-of-distribution (OOD) uncertainty gate. For cross-episode adaptation, we pair episode-level Bayesian opponent inference with finite-horizon backward induction over a heterogeneous policy pool. On a 396-game held-out single-episode suite, synchronized within-episode orchestration achieves 80.43\\% overall score and boosts Team~B performance to 84.34\\% (vs.\\ 81.06\\% overall and 79.29\\% on Team~B for the strongest fixed baseline). On 132 held-out best-of-three (BO3) series, cross-episode orchestration over the heterogeneous pool reaches a 92.05\\% score and 91.67\\% series win rate---a 9.85 percentage-point gain over the strongest fixed baseline ($χ^2=7.579, p<0.01$). Together, our results demonstrate that the effective boundary for policy orchestration is dictated by information quality: shared temporal state makes mid-episode handoffs viable and side-balanced, whereas full-episode evidence unlocks decisive strategic gains across episodes.",
+      "authors": [
+        "Haocheng Sun"
+      ],
+      "published": "2026-12-09T05:53:22Z",
+      "updated": "2026-12-09T05:53:22Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14393",
+      "similarity": 0.9194,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 25,
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "screen_reason": "Multi-agent competitive simulation with strategic policy orchestration and opponent modeling.",
       "open_questions": [],
       "canon": {},
       "suspicious_markers": []
@@ -6694,6 +6721,8 @@
     }
   ],
   "problems": [
+    "screening batch 2/8 failed (25 paper(s) unscreened): call 1.2 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "screening batch 3/8 failed (25 paper(s) unscreened): call 1.3 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "screening batch 4/8 failed (25 paper(s) unscreened): call 1.4 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "screening batch 5/8 failed (25 paper(s) unscreened): call 1.5 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
@@ -6701,14 +6730,11 @@
     "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
     "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
     "no judgements returned; falling back to the screen's verdicts",
-    "2612.15466: question extraction failed (call 3 (2612.15466): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15240: question extraction failed (call 3 (2612.15240): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.15333: question extraction failed (call 3 (2612.15333): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.14348: question extraction failed (call 3 (2612.14348): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
+    "2612.14393: question extraction failed (call 3 (2612.14393): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
   ],
   "failed": [
-    "the judging call returned nothing for 4 paper(s); sent the screen's picks unranked",
-    "every question call failed; 4 paper(s) sent without questions"
+    "the judging call returned nothing for 1 paper(s); sent the screen's picks unranked",
+    "every question call failed; 1 paper(s) sent without questions"
   ],
   "guard": {
     "lakera_enabled": false,

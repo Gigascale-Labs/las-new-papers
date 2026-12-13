@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-12T23:22:09+00:00",
+  "generated_at": "2026-12-13T23:08:20+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -32,7 +32,7 @@
   "counts": {
     "fetched": 370,
     "unseen": 370,
-    "screened": 210,
+    "screened": 213,
     "relevant": 18,
     "kept": 13,
     "anchors": 20
@@ -5833,25 +5833,92 @@
       "novelty": null,
       "one_sentence": "",
       "kept": false
+    },
+    {
+      "arxiv_id": "2612.16678",
+      "title": "A General Framework for Premise-Centric Evaluation of Argument Strength",
+      "authors": [
+        "Leila Amgoud"
+      ],
+      "published": "2026-12-10T12:48:17Z",
+      "updated": "2026-12-10T12:48:17Z",
+      "url": "https://arxiv.org/abs/2612.16678",
+      "similarity": 0.8797,
+      "nearest_anchor_id": "2512.16856",
+      "nearest_anchor_title": "Distributional AGI Safety",
+      "similarity_rank": 198,
+      "relevant": null,
+      "screen_reason": "",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17103",
+      "title": "Simulation-Free Schrödinger Bridges on Riemannian Manifolds",
+      "authors": [
+        "Jianzhe Li",
+        "Yuhao Sun",
+        "Zhenyi Zhang",
+        "Zihan Wang",
+        "Peijie Zhou"
+      ],
+      "published": "2026-12-10T17:01:15Z",
+      "updated": "2026-12-10T17:01:15Z",
+      "url": "https://arxiv.org/abs/2612.17103",
+      "similarity": 0.8795,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 199,
+      "relevant": null,
+      "screen_reason": "",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.16739",
+      "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
+      "authors": [
+        "Kabeh Mohsenzadegan",
+        "Vahid Tavakkoli",
+        "Kyandoghere Kyamakya"
+      ],
+      "published": "2026-12-10T13:17:42Z",
+      "updated": "2026-12-10T13:17:42Z",
+      "url": "https://arxiv.org/abs/2612.16739",
+      "similarity": 0.8794,
+      "nearest_anchor_id": "2509.10147",
+      "nearest_anchor_title": "Virtual Agent Economies",
+      "similarity_rank": 200,
+      "relevant": null,
+      "screen_reason": "",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
     }
   ],
   "problems": [
-    "screening batch 2/8 returned no verdict for 1 paper(s): 2612.16892",
-    "screening batch 3/8 failed (25 paper(s) unscreened): call 1.3 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 4/8 failed (25 paper(s) unscreened): call 1.4 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 5/8 failed (25 paper(s) unscreened): call 1.5 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 7/8 failed (25 paper(s) unscreened): call 1.7 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "no judgements returned; falling back to the screen's verdicts",
-    "2612.17089: question extraction failed (call 3 (2612.17089): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.16331: question extraction failed (call 3 (2612.16331): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)",
-    "2612.16489: question extraction failed (call 3 (2612.16489): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
+    "screening batch 1/8 failed (25 paper(s) unscreened): call 1.1 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "screening batch 2/8 failed (25 paper(s) unscreened): call 1.2 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "screening batch 3/8 failed (25 paper(s) unscreened): call 1.3 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "screening batch 4/8 failed (25 paper(s) unscreened): call 1.4 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "screening batch 5/8 failed (25 paper(s) unscreened): call 1.5 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "screening batch 7/8 failed (25 paper(s) unscreened): call 1.7 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size."
   ],
   "failed": [
-    "the judging call returned nothing for 3 paper(s); sent the screen's picks unranked",
-    "every question call failed; 3 paper(s) sent without questions"
+    "every screening call failed; 200 paper(s) unscreened, nothing sent"
   ],
   "guard": {
     "lakera_enabled": false,
