@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-13T23:08:20+00:00",
+  "generated_at": "2026-12-15T04:00:40+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -30,11 +30,11 @@
     "anchor_count": 20
   },
   "counts": {
-    "fetched": 370,
-    "unseen": 370,
-    "screened": 213,
-    "relevant": 18,
-    "kept": 13,
+    "fetched": 452,
+    "unseen": 439,
+    "screened": 252,
+    "relevant": 23,
+    "kept": 17,
     "anchors": 20
   },
   "papers": [
@@ -445,6 +445,327 @@
       "screen_reason": "Population-level intervention scheduling on information cascades in online rumor spreading.",
       "open_questions": [],
       "canon": {},
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.16755",
+      "title": "Shopping Agents and the Monetization of Marketplaces",
+      "abstract": "Independent shopping agents enable consumers to bypass sponsored placements while continuing to transact on a marketplace. We study how a marketplace that earns advertising revenue and transaction commissions responds to this change in shopping behavior. As comparison becomes more prevalent, the marketplace raises its common commission, increasing the prices paid by all consumers. When agents with a common adoption cost induce additional but incomplete comparison, every consumer is worse off, including those who adopt. The marketplace may exclude agents of intermediate effectiveness, yet accommodate sufficiently effective agents as it becomes able to recover revenue through transaction commissions. Commission regulation can restore the consumer benefits of agent access while inducing the marketplace to exclude a socially valuable technology.",
+      "authors": [
+        "Peter Achim"
+      ],
+      "published": "2026-12-10T13:33:29Z",
+      "updated": "2026-12-10T13:33:29Z",
+      "categories": [
+        "econ.TH"
+      ],
+      "url": "https://arxiv.org/abs/2612.16755",
+      "similarity": 0.9011,
+      "nearest_anchor_id": "2509.10147",
+      "nearest_anchor_title": "Virtual Agent Economies",
+      "similarity_rank": 108,
+      "on_topic": true,
+      "topic_reason": "Studies marketplace-level economic equilibrium response to autonomous shopping agents, a market design question.",
+      "significance": 4,
+      "novelty": 3,
+      "one_sentence": "Models how a marketplace earning commissions and ad revenue adjusts pricing when independent shopping agents let consumers bypass sponsored placements. Finds the marketplace raises commissions, can leave all consumers worse off, and may exclude agents of intermediate effectiveness while regulation can restore consumer benefits.",
+      "screen_reason": "Marketplace dynamics with autonomous agents; pricing and collusion effects across platform, consumer-agent interactions.",
+      "open_questions": [
+        {
+          "question": "The model gives agents a common adoption cost; what happens to prices and consumer surplus when adoption costs differ across consumers?",
+          "label": "not approachable",
+          "reason": "Extending the equilibrium result needs new theory work the profile excludes."
+        },
+        {
+          "question": "Does a marketplace facing competing marketplaces still raise its common commission as agent-driven comparison spreads?",
+          "label": "approachable",
+          "reason": "Can be checked in an agent-based simulation of several marketplaces the researcher can write."
+        },
+        {
+          "question": "Do real marketplaces raise fees or restrict access as shopping agents spread?",
+          "label": "approachable",
+          "reason": "Public fee schedules, seller terms and robots.txt or API access rules are scrapable over time."
+        },
+        {
+          "question": "Which commission caps restore consumer benefits without inducing exclusion of agents?",
+          "label": "approachable",
+          "reason": "A simulated marketplace with a commission cap parameter sweep tests this directly."
+        },
+        {
+          "question": "How effective are current shopping agents at bypassing sponsored placements on live marketplaces?",
+          "label": "not approachable",
+          "reason": "Measuring bypass rates needs platform-side placement and click data."
+        }
+      ],
+      "canon": {
+        "summary": "Models a marketplace that earns both advertising revenue and transaction commissions, and how it responds when independent shopping agents let consumers bypass sponsored placements. Infers from the model that wider comparison leads the marketplace to raise its common commission, that incomplete comparison from agents with a common adoption cost leaves every consumer worse off, and that the marketplace may exclude agents of intermediate effectiveness while accommodating more effective ones. States that commission regulation can restore consumer benefits but induce exclusion of the agent technology.",
+        "tags": [
+          "Agentic Economies",
+          "Policy and Governance"
+        ],
+        "system_type": [
+          "production economy"
+        ],
+        "participant_mix": [
+          "mixed human+AI"
+        ],
+        "observability": [],
+        "focus_area": [
+          "Redesign"
+        ],
+        "threat_model": [
+          "Inequality"
+        ],
+        "claim_type": [
+          "theoretical/conceptual framework",
+          "policy/regulatory analysis"
+        ]
+      },
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.17753",
+      "title": "Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts",
+      "abstract": "Attackers split a harmful task into harmless-looking pieces sent from different accounts, so every request looks fine and blocking them one at a time means refusing many harmless requests. We catch repeated operations after the fact: our detector tags each request by meaning (topic group x rare word) and counts how many different accounts share a rare tag pair within six hours, with no labels, no description of the harm and no account linking. We planted 62 harmful and 59 harmless split-up tasks in 190,876 real chatbot requests (WildChat); a task counts as caught when at least half the requests in one of the day's five top alerts belong to it. With each piece sent three times, 87% of harmful tasks are caught at normal traffic and 81% on four days stacked to 34x traffic, against 19-39% for a per-request guard even at five, and two held-out traffic periods match. Harmless coordinated tasks are caught too (97%): the detector finds coordination, and a small local model reading each alert names the hidden goal far more often than topic labels. The signal survives rewording but not long padding; we report all 29 pre-registered verdicts, including the 13 that failed.",
+      "authors": [
+        "Alan Aqrawi",
+        "Arian Abbasi"
+      ],
+      "published": "2026-12-10T22:55:38Z",
+      "updated": "2026-12-10T22:55:38Z",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.17753",
+      "similarity": 0.8903,
+      "nearest_anchor_id": "2605.13860",
+      "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+      "similarity_rank": 181,
+      "on_topic": true,
+      "topic_reason": "Detects coordinated malicious behavior spread across many unlinked accounts, a population-scale monitoring problem.",
+      "significance": 4,
+      "novelty": 3,
+      "one_sentence": "Builds a detector that tags chatbot requests by topic and rare word, then flags accounts sharing rare tag pairs within six hours to catch split-up attacks. Tested on 190,876 WildChat requests with planted harmful and harmless split tasks, catching 87% of harmful tasks at normal traffic and 81% at 34x traffic.",
+      "screen_reason": "Detecting coordinated attacks across unlinked accounts—multi-agent coordination and aggregate observability.",
+      "open_questions": [
+        {
+          "question": "The detector flags harmless coordinated tasks at 97%, so how can a monitor separate harmful coordination from benign coordination without labels?",
+          "label": "approachable",
+          "reason": "WildChat is public and the tagging pipeline is reimplementable in weeks"
+        },
+        {
+          "question": "The signal survives rewording but not long padding, so what detection method catches split-up tasks whose pieces are padded with filler text?",
+          "label": "approachable",
+          "reason": "padding variants can be generated and tested against the same public corpus"
+        },
+        {
+          "question": "Detection is reported with each piece sent three times, so how does catch rate change when an attacker sends each piece once?",
+          "label": "approachable",
+          "reason": "planting frequency is a parameter of a self-written injection experiment"
+        },
+        {
+          "question": "Results cover traffic stacked to 34x, so does the alert ranking hold at the request volumes of a deployed assistant?",
+          "label": "not approachable",
+          "reason": "needs production-scale request logs from a deployed platform"
+        },
+        {
+          "question": "The detector uses a six-hour window, so how do attackers evade it by spreading pieces over days or weeks?",
+          "label": "approachable",
+          "reason": "window length and injection spacing are free parameters in a local replication"
+        }
+      ],
+      "canon": {
+        "summary": "Presents a detector for harmful tasks that attackers split across unlinked accounts, which tags each request by topic group and rare word and counts distinct accounts sharing a tag pair within six hours. Plants 62 harmful and 59 harmless split-up tasks in 190,876 WildChat requests and reports 87% of harmful tasks caught at normal traffic and 81% at 34x traffic, against 19-39% for a per-request guard. Reports that the signal survives rewording but not long padding, and lists all 29 pre-registered verdicts, including 13 failures.",
+        "tags": [
+          "Monitoring",
+          "Security & Adversarial Robustness",
+          "Threat Models"
+        ],
+        "system_type": [],
+        "participant_mix": [
+          "mixed human+AI"
+        ],
+        "observability": [
+          "interactions observable",
+          "aggregates observable"
+        ],
+        "focus_area": [
+          "Monitoring"
+        ],
+        "threat_model": [
+          "Partially Observable Systems"
+        ],
+        "claim_type": [
+          "proposed method/system",
+          "empirical study"
+        ]
+      },
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.15920",
+      "title": "Two-commodity kinetic exchange: suppressed condensation, heavy tails",
+      "abstract": "We introduce an autonomous two-commodity kinetic exchange model. A simple geometric condition couples two conserved inventories, suppressing the wealth condensation of one-dimensional models and yielding a bounded, non-ergodic stationary state. The same rule generates heavy-tailed fluctuations without external driving. The impact-volume relation has a robust effective exponent δ = 0.35, systematically distinct from the empirical δ = 1/2. This shows that the square-root law is not universal: it requires microscopic ingredients beyond a minimal conservative exchange.",
+      "authors": [
+        "Pedro R. Del Santoro",
+        "Alejandro M. F. Rivas"
+      ],
+      "published": "2026-12-10T00:00:10Z",
+      "updated": "2026-12-10T00:00:10Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "econ.EM",
+        "physics.soc-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.15920",
+      "similarity": 0.9066,
+      "nearest_anchor_id": "2503.13395",
+      "nearest_anchor_title": "Causal Emergence 2.0: Quantifying emergent complexity",
+      "similarity_rank": 83,
+      "on_topic": true,
+      "topic_reason": "Agent-based kinetic exchange model of wealth distribution across many interacting economic agents.",
+      "significance": 3,
+      "novelty": 3,
+      "one_sentence": "Proposes a two-commodity kinetic exchange model coupling two conserved inventories via a geometric rule. Shows this suppresses wealth condensation and produces heavy-tailed fluctuations with an effective exponent of 0.35, differing from the empirical 1/2 square-root law.",
+      "screen_reason": "Agent-based economic model; wealth distribution and systemic stability in multi-agent markets.",
+      "open_questions": [
+        {
+          "question": "Which microscopic ingredients added to a conservative exchange rule recover the empirical square-root impact-volume law?",
+          "label": "approachable",
+          "reason": "Requires only extending the kinetic exchange simulation with candidate rules"
+        },
+        {
+          "question": "Does the suppression of wealth condensation persist when the model holds more than two conserved commodities?",
+          "label": "approachable",
+          "reason": "A multi-commodity version of the same agent-based model is simple to code and run"
+        },
+        {
+          "question": "Does the effective exponent δ = 0.35 appear in real order-flow data, or only in the minimal conservative model?",
+          "label": "approachable",
+          "reason": "Public crypto and equity trade data allow impact-volume estimation"
+        },
+        {
+          "question": "Does the bounded, non-ergodic stationary state survive when agents choose exchange partners and quantities strategically instead of exchanging at random?",
+          "label": "approachable",
+          "reason": "Strategic or learning agents can be substituted into a self-written simulation"
+        },
+        {
+          "question": "What analytic conditions on the geometric coupling rule guarantee non-ergodicity and heavy tails?",
+          "label": "not approachable",
+          "reason": "Needs proof work in kinetic theory, which the profile excludes"
+        }
+      ],
+      "canon": {
+        "summary": "Introduces a two-commodity kinetic exchange model in which a geometric condition couples two conserved inventories. The coupling suppresses the wealth condensation seen in one-commodity models and yields a bounded, non-ergodic stationary state with heavy-tailed fluctuations and no external driving. The model gives an impact-volume exponent of δ = 0.35, distinct from the empirical δ = 1/2.",
+        "tags": [
+          "Financial Systems & Systemic Risk",
+          "Simulation and Digital Twins",
+          "Inequality"
+        ],
+        "system_type": [
+          "financial system",
+          "production economy"
+        ],
+        "participant_mix": [],
+        "observability": [
+          "aggregates observable"
+        ],
+        "focus_area": [
+          "Simulation"
+        ],
+        "threat_model": [
+          "Inequality",
+          "Systemic Instability"
+        ],
+        "claim_type": [
+          "theoretical/conceptual framework",
+          "proposed method/system"
+        ]
+      },
+      "suspicious_markers": []
+    },
+    {
+      "arxiv_id": "2612.16045",
+      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "abstract": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is inherently dynamic. Indeed, as interactions unfold, bias can accumulate and diverge within the training data, which the model may internalize, ultimately leading to recommendations that compound unfairness. Existing temporal fairness methods tend to address either consumer-side or provider-side fairness in the recommendations. Additionally, they can overlook bias in certain item categories, making their fairness schemes too shallow. In this work, we introduce a temporal, category-aware fairness constraint designed to mitigate bias as it emerges and evolves throughout the recommendation trajectory. Our method integrates fairness objectives into reinforcement-learning-based recommenders, enabling explicit long-term control over exposure patterns across both sensitive user groups and item categories. We evaluate our approach across multiple datasets, including ML100K, ML1M, and a curated genre-enhanced LastFM1K dataset, and across several recommendation models. Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.",
+      "authors": [
+        "Tahsin Alamgir Kheya",
+        "Thommen George Karimpanal",
+        "Mohamed Reda Bouadjenek",
+        "Sunil Aryal"
+      ],
+      "published": "2026-12-10T03:33:28Z",
+      "updated": "2026-12-10T03:33:28Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.16045",
+      "similarity": 0.8951,
+      "nearest_anchor_id": "2411.11581",
+      "nearest_anchor_title": "OASIS: Open Agent Social Interaction Simulations with One Million Agents",
+      "similarity_rank": 151,
+      "on_topic": true,
+      "topic_reason": "Studies how bias accumulates over time across many users in recommendation systems, a population-level feedback dynamic.",
+      "significance": 3,
+      "novelty": 2,
+      "one_sentence": "Introduces a temporal, category-aware fairness constraint integrated into reinforcement-learning recommenders to control exposure bias over time. Tests it on ML100K, ML1M, and a curated LastFM1K dataset, reducing stereotypical biases while preserving recommendation quality.",
+      "screen_reason": "Feedback loops and bias accumulation in recommendation systems at scale across user populations and items; population-level fairness dynamics.",
+      "open_questions": [
+        {
+          "question": "Does the category-aware temporal fairness constraint still reduce bias when users respond to recommendations in a closed feedback loop, rather than on fixed logged datasets?",
+          "label": "approachable",
+          "reason": "Needs only a simulator of user response plus public ML100K/ML1M data"
+        },
+        {
+          "question": "How does the fairness constraint behave on recommendation domains outside movies and music, such as news, jobs or products?",
+          "label": "approachable",
+          "reason": "Public recommendation datasets exist for these domains"
+        },
+        {
+          "question": "What is the trade-off curve between recommendation quality and the strength of the temporal fairness constraint?",
+          "label": "approachable",
+          "reason": "Requires only a parameter sweep over the released public benchmarks"
+        },
+        {
+          "question": "Does joint control of consumer-side and provider-side exposure create new aggregate failure modes, such as herding of users into a few item categories?",
+          "label": "approachable",
+          "reason": "Measurable from simulated exposure logs the researcher can generate"
+        },
+        {
+          "question": "Does the method hold up on a live deployed recommender with real users?",
+          "label": "not approachable",
+          "reason": "Needs platform access and human subjects"
+        }
+      ],
+      "canon": {
+        "summary": "Introduces a temporal, category-aware fairness constraint for reinforcement-learning-based recommenders, controlling exposure across sensitive user groups and item categories over the recommendation trajectory. Evaluates the method on ML100K, ML1M and a curated genre-enhanced LastFM1K dataset across several recommendation models, and reports reduced stereotypical bias with maintained recommendation quality.",
+        "tags": [
+          "Control and Steering",
+          "Emergent Harms and Capabilities"
+        ],
+        "system_type": [
+          "social network"
+        ],
+        "participant_mix": [],
+        "observability": [
+          "aggregates observable",
+          "interactions observable"
+        ],
+        "focus_area": [
+          "Steering",
+          "Design"
+        ],
+        "threat_model": [
+          "Inequality"
+        ],
+        "claim_type": [
+          "proposed method/system",
+          "empirical study"
+        ]
+      },
       "suspicious_markers": []
     }
   ],
@@ -5905,21 +6226,1019 @@
       "novelty": null,
       "one_sentence": "",
       "kept": false
+    },
+    {
+      "arxiv_id": "2612.17512",
+      "title": "Disruptive by Whose Capability? What the Label Credits When a Firm Builds on Another Company's AI Model",
+      "authors": [
+        "Kwan Soo Shin"
+      ],
+      "published": "2026-12-10T12:10:51Z",
+      "updated": "2026-12-10T12:10:51Z",
+      "url": "https://arxiv.org/abs/2612.17512",
+      "similarity": 0.9286,
+      "nearest_anchor_id": "2512.16856",
+      "nearest_anchor_title": "Distributional AGI Safety",
+      "similarity_rank": 16,
+      "relevant": false,
+      "screen_reason": "Typology for crediting innovation capability; conceptual framework, not agent systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17605",
+      "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+      "authors": [
+        "Zhengzhou Cai",
+        "Yuxin Chen",
+        "Jiazhou Xu",
+        "Shugui Liu",
+        "Rui Wang",
+        "Xierui Song",
+        "Xiangnan He",
+        "Xiang Wang",
+        "An Zhang",
+        "Tat-Seng Chua"
+      ],
+      "published": "2026-12-10T19:51:49Z",
+      "updated": "2026-12-10T19:51:49Z",
+      "url": "https://arxiv.org/abs/2612.17605",
+      "similarity": 0.9267,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 22,
+      "relevant": false,
+      "screen_reason": "Agent performance benchmark on physics tasks; single-agent capability test.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17704",
+      "title": "Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning",
+      "authors": [
+        "Ramraj Chandradevan",
+        "Sayontan Ghosh"
+      ],
+      "published": "2026-12-10T21:46:06Z",
+      "updated": "2026-12-10T21:46:06Z",
+      "url": "https://arxiv.org/abs/2612.17704",
+      "similarity": 0.9247,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 29,
+      "relevant": false,
+      "screen_reason": "Mechanistic analysis of single model compositionality, not multi-agent systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17785",
+      "title": "READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models",
+      "authors": [
+        "Zequn Chen",
+        "Jingfen Zhang",
+        "Siyuan Huang",
+        "Hongcheng Wang"
+      ],
+      "published": "2026-12-10T23:51:21Z",
+      "updated": "2026-12-10T23:51:21Z",
+      "url": "https://arxiv.org/abs/2612.17785",
+      "similarity": 0.9228,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 30,
+      "relevant": false,
+      "screen_reason": "Single vision-language model memorization issue, not multi-agent systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17685",
+      "title": "Localized Uncertainty in LLM-Generated Code: Hidden-State Signals for Hallucination Detection",
+      "authors": [
+        "Yuzhe Ou",
+        "Yifan Zhang",
+        "Tianhao Wang",
+        "Leyang Zeng",
+        "Ryan Juramongkol",
+        "Haipeng Cai",
+        "Feng Chen"
+      ],
+      "published": "2026-12-10T21:19:33Z",
+      "updated": "2026-12-10T21:19:33Z",
+      "url": "https://arxiv.org/abs/2612.17685",
+      "similarity": 0.9222,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 35,
+      "relevant": false,
+      "screen_reason": "Single model hallucination detection analysis, not multi-agent systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17741",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "authors": [
+        "William Watson",
+        "Nicole Cho",
+        "Chip Huyen",
+        "Brian Jabarian",
+        "Niloofar Mireshghallah"
+      ],
+      "published": "2026-12-10T22:34:03Z",
+      "updated": "2026-12-10T22:34:03Z",
+      "url": "https://arxiv.org/abs/2612.17741",
+      "similarity": 0.9193,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 36,
+      "relevant": true,
+      "screen_reason": "Multiple AI agents forecasting elections; studies how agent population compares to prediction market collective behavior.",
+      "on_topic": false,
+      "topic_reason": "Benchmarks single AI agents' forecasting capability against prediction-market prices, not population dynamics itself.",
+      "significance": 2,
+      "novelty": 2,
+      "one_sentence": "Introduces SwingState, a benchmark testing seven LLM agents' election forecasts against Polymarket prices over five weeks. Finds agents underperform market prices, stop researching prematurely, and vary widely in search versus reasoning skill.",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17769",
+      "title": "CALM: Construct Alignment in Language Models",
+      "authors": [
+        "Jiaee Cheong",
+        "Onur Altay Topaloğlu",
+        "Yusuf Meriç Karadağ",
+        "Gülay Oklan",
+        "İsmail Talaz",
+        "Doruk Berke Yurtsizoglu",
+        "Paul Liang",
+        "Sinan Kalkan"
+      ],
+      "published": "2026-12-10T23:17:20Z",
+      "updated": "2026-12-10T23:17:20Z",
+      "url": "https://arxiv.org/abs/2612.17769",
+      "similarity": 0.9179,
+      "nearest_anchor_id": "2512.02682",
+      "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+      "similarity_rank": 40,
+      "relevant": false,
+      "screen_reason": "Model evaluation methodology, not multi-agent systems or populations.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.19197",
+      "title": "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models",
+      "authors": [
+        "Amanuel Ergogo",
+        "Grant Henderson",
+        "Miguel Mateo Osorio Vela",
+        "Vidhi Mudaliar",
+        "Zhao Han"
+      ],
+      "published": "2026-12-10T23:30:58Z",
+      "updated": "2026-12-10T23:30:58Z",
+      "url": "https://arxiv.org/abs/2612.19197",
+      "similarity": 0.9167,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 44,
+      "relevant": false,
+      "screen_reason": "Single robot collaboration study, not population-scale multi-agent systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17637",
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "authors": [
+        "Suman Nath",
+        "Shilpa Prabandham",
+        "Leonardo de Oliveira Nunes",
+        "Ranveer Chandra",
+        "Gabriel Batista de Almeida",
+        "Anita Rajan",
+        "Prakul Gupta",
+        "Aditi Jain",
+        "Loc Huynh",
+        "Angels de Luis Balaguer",
+        "Khushboo Aggarwal",
+        "Alina Zaieva",
+        "Tusher Chakraborty"
+      ],
+      "published": "2026-12-10T20:34:10Z",
+      "updated": "2026-12-10T20:34:10Z",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "similarity": 0.9146,
+      "nearest_anchor_id": "2604.10290",
+      "nearest_anchor_title": "AI Organizations are More Effective but Less Aligned than Individual Agents",
+      "similarity_rank": 49,
+      "relevant": false,
+      "screen_reason": "Tool virtualization infrastructure for agents, engineering mechanism not emergent population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17584",
+      "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+      "authors": [
+        "Ali Mamaghani",
+        "Narendran Srinivasan",
+        "Qingyuan Zheng",
+        "Sushila Seshasayee",
+        "Ushasi Ghosh",
+        "Srinivas Shakkottai",
+        "Dinesh Bharadia"
+      ],
+      "published": "2026-12-10T19:28:16Z",
+      "updated": "2026-12-10T19:28:16Z",
+      "url": "https://arxiv.org/abs/2612.17584",
+      "similarity": 0.9099,
+      "nearest_anchor_id": "2605.13860",
+      "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+      "similarity_rank": 67,
+      "relevant": false,
+      "screen_reason": "Infrastructure: analyzing 5G logs with neuro-symbolic agent pipeline.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17771",
+      "title": "Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures",
+      "authors": [
+        "Tim Schlippe",
+        "Mustafa Tuna",
+        "Baskhad Idrisov",
+        "Kristina Schaaff"
+      ],
+      "published": "2026-12-10T23:19:30Z",
+      "updated": "2026-12-10T23:19:30Z",
+      "url": "https://arxiv.org/abs/2612.17771",
+      "similarity": 0.9076,
+      "nearest_anchor_id": "2502.08691",
+      "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+      "similarity_rank": 76,
+      "relevant": false,
+      "screen_reason": "Single LLM model properties across versions; not population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17720",
+      "title": "Poisoning Preference Learning through Indirect Behavioral Comparisons",
+      "authors": [
+        "Robin Sieber",
+        "Lukas Fluri",
+        "Xin Chen",
+        "Roberto-Rafael Maura-Rivero"
+      ],
+      "published": "2026-12-10T22:00:02Z",
+      "updated": "2026-12-10T22:00:02Z",
+      "url": "https://arxiv.org/abs/2612.17720",
+      "similarity": 0.9066,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 84,
+      "relevant": true,
+      "screen_reason": "Preference aggregation shapes training outcomes; population-level behavioral tournament effects.",
+      "on_topic": false,
+      "topic_reason": "Studies poisoning attacks on preference learning for one model's RLHF training, not multi-agent population dynamics.",
+      "significance": 2,
+      "novelty": 3,
+      "one_sentence": "Models preference data as a behavioral tournament connecting RLHF reward models to Borda-count-like ranking and NLHF to pairwise winners. Shows flipping 5% of labels in HH-RLHF raises a trained model's unsafe response rate from 16% to 28%.",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17689",
+      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+      "authors": [
+        "Tristan Melfi",
+        "Irina Espejo Morales",
+        "Alan Chen",
+        "Alisha N. Jones"
+      ],
+      "published": "2026-12-10T21:23:58Z",
+      "updated": "2026-12-10T21:23:58Z",
+      "url": "https://arxiv.org/abs/2612.17689",
+      "similarity": 0.9047,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 89,
+      "relevant": false,
+      "screen_reason": "RNA structure prediction domain application; single-agent task.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17570",
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+      "authors": [
+        "Prajwal Singhania",
+        "Emir Gencer",
+        "Abhinav Bhatele"
+      ],
+      "published": "2026-12-10T19:15:40Z",
+      "updated": "2026-12-10T19:15:40Z",
+      "url": "https://arxiv.org/abs/2612.17570",
+      "similarity": 0.904,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 95,
+      "relevant": false,
+      "screen_reason": "LLM inference deployment optimization; infrastructure not population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17588",
+      "title": "The Agreement Trap in Human-AI Decision-Making",
+      "authors": [
+        "Prasanna Parasurama",
+        "Panos Ipeirotis"
+      ],
+      "published": "2026-12-10T19:34:57Z",
+      "updated": "2026-12-10T19:34:57Z",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "similarity": 0.9036,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 101,
+      "relevant": true,
+      "screen_reason": "Population-scale hiring outcomes affected by screener-expert agreement across 799k applications; systemic effects on candidate pools.",
+      "on_topic": false,
+      "topic_reason": "Analyzes a fixed two-stage human-AI screening pipeline for hiring, not an emergent multi-agent population system.",
+      "significance": 3,
+      "novelty": 3,
+      "one_sentence": "Builds an analytical model of two-stage human-AI selection pipelines and derives a critical agreement threshold above which screeners lower selection quality. Tests the model on about 799,000 application records across 3,608 job postings, estimating a 26% average probability of quality loss.",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17590",
+      "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+      "authors": [
+        "Xiangchen Li",
+        "Falong Fan",
+        "Saeid Ghafouri",
+        "Farhana Amin",
+        "Mona Moghadampanah",
+        "Harpreet Dhillon",
+        "Dimitrios S. Nikolopoulos"
+      ],
+      "published": "2026-12-10T19:35:50Z",
+      "updated": "2026-12-10T19:35:50Z",
+      "url": "https://arxiv.org/abs/2612.17590",
+      "similarity": 0.9005,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 113,
+      "relevant": false,
+      "screen_reason": "Multi-agent LLM infrastructure optimization; engineering efficiency, not population dynamics or emergence.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17722",
+      "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "authors": [
+        "Yufa Zhou",
+        "Yu Li"
+      ],
+      "published": "2026-12-10T22:00:30Z",
+      "updated": "2026-12-10T22:00:30Z",
+      "url": "https://arxiv.org/abs/2612.17722",
+      "similarity": 0.8992,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 117,
+      "relevant": false,
+      "screen_reason": "Post-training update composition across checkpoints; single model lineage analysis.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17500",
+      "title": "Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin",
+      "authors": [
+        "Yan Tao",
+        "Xiaoran Cai",
+        "Yunyu He",
+        "Claudio J. Tessone"
+      ],
+      "published": "2026-12-10T03:29:31Z",
+      "updated": "2026-12-10T03:29:31Z",
+      "url": "https://arxiv.org/abs/2612.17500",
+      "similarity": 0.8984,
+      "nearest_anchor_id": "2509.10147",
+      "nearest_anchor_title": "Virtual Agent Economies",
+      "similarity_rank": 123,
+      "relevant": true,
+      "screen_reason": "Economic incentives and profitability of quantum attacks on Bitcoin network; system-level security and economics at population scale.",
+      "on_topic": false,
+      "topic_reason": "Economic model of a single attacker's incentive to break Bitcoin cryptography, not multi-agent population dynamics.",
+      "significance": 1,
+      "novelty": 2,
+      "one_sentence": "Develops an economic model of quantum on-spend attacks against Bitcoin, accounting for computation cost, transaction value, and confirmation delay. Finds the profitability window stays limited to roughly three to five and a half hours on an honest network.",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17733",
+      "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+      "authors": [
+        "Rahath Malladi",
+        "Rajesh K. Gupta",
+        "Tauhidur Rahman"
+      ],
+      "published": "2026-12-10T22:11:37Z",
+      "updated": "2026-12-10T22:11:37Z",
+      "url": "https://arxiv.org/abs/2612.17733",
+      "similarity": 0.8979,
+      "nearest_anchor_id": "2509.10147",
+      "nearest_anchor_title": "Virtual Agent Economies",
+      "similarity_rank": 129,
+      "relevant": false,
+      "screen_reason": "Single robot learning about body degradation, not multi-agent dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17673",
+      "title": "From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory",
+      "authors": [
+        "Bhargav Shandilya",
+        "Ashkan Jeddi",
+        "Mariyam Amir",
+        "Mohammadmahdi Shokri",
+        "Saman Zarandioon"
+      ],
+      "published": "2026-12-10T21:08:14Z",
+      "updated": "2026-12-10T21:08:14Z",
+      "url": "https://arxiv.org/abs/2612.17673",
+      "similarity": 0.8979,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 130,
+      "relevant": false,
+      "screen_reason": "Medical QA domain application with two agents on one task, not population-scale.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17751",
+      "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
+      "authors": [
+        "Soumyajyoti Mohanta",
+        "Shresth Kasyap",
+        "Sasmit Shashwat",
+        "Aditya Sharma",
+        "Harsh Raj",
+        "Shobhit Raj",
+        "Neha Reddy Sabbidi",
+        "Ishika Gupta",
+        "Neetish Kumar",
+        "Utsav Kumar Nareti",
+        "Saba Akram",
+        "Kumari Priya",
+        "Bibek Das",
+        "Chandranath Adak"
+      ],
+      "published": "2026-12-10T22:50:33Z",
+      "updated": "2026-12-10T22:50:33Z",
+      "url": "https://arxiv.org/abs/2612.17751",
+      "similarity": 0.8977,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 132,
+      "relevant": false,
+      "screen_reason": "Scientific figure classification benchmark, single-task domain work.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17541",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "authors": [
+        "Hyeongmin Lee",
+        "Seonghu Jeon",
+        "Sunghwan Hong",
+        "Jaeyoon Jung",
+        "Suhwan Choi",
+        "Jin Hyeon Kim",
+        "Seungryong Kim",
+        "Yunsung Lee"
+      ],
+      "published": "2026-12-10T19:00:04Z",
+      "updated": "2026-12-10T19:00:04Z",
+      "url": "https://arxiv.org/abs/2612.17541",
+      "similarity": 0.8971,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 135,
+      "relevant": false,
+      "screen_reason": "Single robot bimanual task with fixed partner, narrow domain application.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17505",
+      "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+      "authors": [
+        "Trisrota Bose",
+        "Radu Timofte",
+        "Dmitry Ignatov"
+      ],
+      "published": "2026-12-10T08:06:11Z",
+      "updated": "2026-12-10T08:06:11Z",
+      "url": "https://arxiv.org/abs/2612.17505",
+      "similarity": 0.8963,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 139,
+      "relevant": false,
+      "screen_reason": "Neural architecture search prediction, single-model selection.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.19194",
+      "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
+      "authors": [
+        "Runguo Li"
+      ],
+      "published": "2026-12-10T22:09:48Z",
+      "updated": "2026-12-10T22:09:48Z",
+      "url": "https://arxiv.org/abs/2612.19194",
+      "similarity": 0.8958,
+      "nearest_anchor_id": "2509.10147",
+      "nearest_anchor_title": "Virtual Agent Economies",
+      "similarity_rank": 144,
+      "relevant": false,
+      "screen_reason": "Single model training method with verifiable rewards, not systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17521",
+      "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+      "authors": [
+        "Surya Saka"
+      ],
+      "published": "2026-12-10T18:20:13Z",
+      "updated": "2026-12-10T18:20:13Z",
+      "url": "https://arxiv.org/abs/2612.17521",
+      "similarity": 0.8957,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 145,
+      "relevant": false,
+      "screen_reason": "Predicting court outcomes from language, not agent population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17611",
+      "title": "Factorizing Sequences for Generative Recommendation",
+      "authors": [
+        "Ahmad Bin Rabiah",
+        "Xiangyi Chen",
+        "Julian McAuley"
+      ],
+      "published": "2026-12-10T20:00:08Z",
+      "updated": "2026-12-10T20:00:08Z",
+      "url": "https://arxiv.org/abs/2612.17611",
+      "similarity": 0.8954,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 147,
+      "relevant": false,
+      "screen_reason": "Recommender system improvement, single-agent model optimization.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17647",
+      "title": "SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation",
+      "authors": [
+        "Zhiqi Qi",
+        "Xuan Di"
+      ],
+      "published": "2026-12-10T20:46:30Z",
+      "updated": "2026-12-10T20:46:30Z",
+      "url": "https://arxiv.org/abs/2612.17647",
+      "similarity": 0.8951,
+      "nearest_anchor_id": "2506.12078",
+      "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+      "similarity_rank": 150,
+      "relevant": false,
+      "screen_reason": "Traffic flow prediction model, macroscopic not agent-based dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17509",
+      "title": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+      "authors": [
+        "Naveen Karthikeyan",
+        "Pranav Swaroop S",
+        "R Suhaas",
+        "Gokulakrishnan S"
+      ],
+      "published": "2026-12-10T10:54:33Z",
+      "updated": "2026-12-10T10:54:33Z",
+      "url": "https://arxiv.org/abs/2612.17509",
+      "similarity": 0.8951,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 152,
+      "relevant": false,
+      "screen_reason": "Phishing detection classifier; single-task cybersecurity model, not population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17761",
+      "title": "Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Milad Farjadnasab",
+        "Shahin Sirouspour"
+      ],
+      "published": "2026-12-10T23:05:36Z",
+      "updated": "2026-12-10T23:05:36Z",
+      "url": "https://arxiv.org/abs/2612.17761",
+      "similarity": 0.8948,
+      "nearest_anchor_id": "2509.10147",
+      "nearest_anchor_title": "Virtual Agent Economies",
+      "similarity_rank": 156,
+      "relevant": false,
+      "screen_reason": "Small fixed robot team coordination for search-rescue; domain-specific small-N task, not population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17781",
+      "title": "On Action-Component Subset Ratios in PPO for Factored Action Spaces",
+      "authors": [
+        "Mathis Le Bail",
+        "Clément Elliker",
+        "Alexi Canesse",
+        "Arthur Godet",
+        "Jesse Read",
+        "Sonia Vanier"
+      ],
+      "published": "2026-12-10T23:36:05Z",
+      "updated": "2026-12-10T23:36:05Z",
+      "url": "https://arxiv.org/abs/2612.17781",
+      "similarity": 0.8929,
+      "nearest_anchor_id": "2502.14143",
+      "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+      "similarity_rank": 165,
+      "relevant": false,
+      "screen_reason": "Single-agent RL with factored actions; model-level algorithm variant, not population systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17656",
+      "title": "ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval",
+      "authors": [
+        "Tengjia Kang",
+        "Fanghui Sun",
+        "Jilong Zhang",
+        "He Hao",
+        "Ying Ma"
+      ],
+      "published": "2026-12-10T20:52:17Z",
+      "updated": "2026-12-10T20:52:17Z",
+      "url": "https://arxiv.org/abs/2612.17656",
+      "similarity": 0.8928,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 166,
+      "relevant": false,
+      "screen_reason": "3D scene retrieval framework; single-task visual model improvement, not population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17559",
+      "title": "Adaptive Target-Charging with Privacy Filters and Individual Accounting",
+      "authors": [
+        "Peihan Liu",
+        "Alison Caulfield",
+        "Mark Chen",
+        "Rachel Cummings",
+        "Roxana Geambasu",
+        "Mathias Lécuyer",
+        "Pierre Tholoniat"
+      ],
+      "published": "2026-12-10T19:04:39Z",
+      "updated": "2026-12-10T19:04:39Z",
+      "url": "https://arxiv.org/abs/2612.17559",
+      "similarity": 0.8925,
+      "nearest_anchor_id": "2509.10147",
+      "nearest_anchor_title": "Virtual Agent Economies",
+      "similarity_rank": 168,
+      "relevant": false,
+      "screen_reason": "Privacy-preserving query monitoring; technical privacy mechanism, not agent population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17604",
+      "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+      "authors": [
+        "Hongye Jin",
+        "Linwei Li",
+        "Xiaotian Han",
+        "Xin Liu",
+        "Haoyang Wen",
+        "Sha Li",
+        "Chia-Yuan Chang",
+        "Qingyu Yin",
+        "Tuo Zhao",
+        "Binxuan Huang"
+      ],
+      "published": "2026-12-10T19:51:49Z",
+      "updated": "2026-12-10T19:51:49Z",
+      "url": "https://arxiv.org/abs/2612.17604",
+      "similarity": 0.8922,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 170,
+      "relevant": false,
+      "screen_reason": "MoE training optimization; model-level failure mode, not population-scale dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17524",
+      "title": "Detecting memorization in jet generative models with neural scaling laws",
+      "authors": [
+        "Gregor Kasieczka",
+        "Ian Pang",
+        "Agni Purani",
+        "David Shih"
+      ],
+      "published": "2026-12-10T19:00:01Z",
+      "updated": "2026-12-10T19:00:01Z",
+      "url": "https://arxiv.org/abs/2612.17524",
+      "similarity": 0.8911,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 177,
+      "relevant": false,
+      "screen_reason": "Physics domain, memorization in one generative model.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17639",
+      "title": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
+      "authors": [
+        "DatologyAI Team",
+        "Luke Merrick",
+        "Troy Dutton",
+        "Anshuman Suri"
+      ],
+      "published": "2026-12-10T20:36:06Z",
+      "updated": "2026-12-10T20:36:06Z",
+      "url": "https://arxiv.org/abs/2612.17639",
+      "similarity": 0.891,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 178,
+      "relevant": false,
+      "screen_reason": "Embedding model improvement, single model, no population scale.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17692",
+      "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+      "authors": [
+        "Itamar Mishani",
+        "Mukund Krishnakumar",
+        "Oren Salzman",
+        "Maxim Likhachev"
+      ],
+      "published": "2026-12-10T21:28:25Z",
+      "updated": "2026-12-10T21:28:25Z",
+      "url": "https://arxiv.org/abs/2612.17692",
+      "similarity": 0.8908,
+      "nearest_anchor_id": "2604.10290",
+      "nearest_anchor_title": "AI Organizations are More Effective but Less Aligned than Individual Agents",
+      "similarity_rank": 180,
+      "relevant": false,
+      "screen_reason": "Single robot manipulation planning, no population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17753",
+      "title": "Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts",
+      "authors": [
+        "Alan Aqrawi",
+        "Arian Abbasi"
+      ],
+      "published": "2026-12-10T22:55:38Z",
+      "updated": "2026-12-10T22:55:38Z",
+      "url": "https://arxiv.org/abs/2612.17753",
+      "similarity": 0.8903,
+      "nearest_anchor_id": "2605.13860",
+      "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+      "similarity_rank": 181,
+      "relevant": true,
+      "screen_reason": "Detecting coordinated attacks across unlinked accounts—multi-agent coordination and aggregate observability.",
+      "on_topic": true,
+      "topic_reason": "Detects coordinated malicious behavior spread across many unlinked accounts, a population-scale monitoring problem.",
+      "significance": 4,
+      "novelty": 3,
+      "one_sentence": "Builds a detector that tags chatbot requests by topic and rare word, then flags accounts sharing rare tag pairs within six hours to catch split-up attacks. Tested on 190,876 WildChat requests with planted harmful and harmless split tasks, catching 87% of harmful tasks at normal traffic and 81% at 34x traffic.",
+      "kept": true
+    },
+    {
+      "arxiv_id": "2612.17672",
+      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "authors": [
+        "Zihao Zhang",
+        "Zeyu Yang",
+        "Omar Chowdhury",
+        "Tianyin Xu",
+        "Shuai Mu"
+      ],
+      "published": "2026-12-10T21:08:09Z",
+      "updated": "2026-12-10T21:08:09Z",
+      "url": "https://arxiv.org/abs/2612.17672",
+      "similarity": 0.8895,
+      "nearest_anchor_id": "2512.02682",
+      "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+      "similarity_rank": 184,
+      "relevant": false,
+      "screen_reason": "Distributed systems verification, not emergent multi-agent behavior.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17696",
+      "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+      "authors": [
+        "Bartłomiej Marek",
+        "Antoni Kowalczuk",
+        "Om Thakkar",
+        "Adam Dziedzic",
+        "Franziska Boenisch"
+      ],
+      "published": "2026-12-10T21:34:43Z",
+      "updated": "2026-12-10T21:34:43Z",
+      "url": "https://arxiv.org/abs/2612.17696",
+      "similarity": 0.8886,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 193,
+      "relevant": false,
+      "screen_reason": "Privacy audit of single multimodal model, no agent systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
     }
   ],
-  "problems": [
-    "screening batch 1/8 failed (25 paper(s) unscreened): call 1.1 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "screening batch 2/8 failed (25 paper(s) unscreened): call 1.2 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "screening batch 3/8 failed (25 paper(s) unscreened): call 1.3 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "screening batch 4/8 failed (25 paper(s) unscreened): call 1.4 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "screening batch 5/8 failed (25 paper(s) unscreened): call 1.5 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "screening batch 7/8 failed (25 paper(s) unscreened): call 1.7 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size."
-  ],
-  "failed": [
-    "every screening call failed; 200 paper(s) unscreened, nothing sent"
-  ],
+  "problems": [],
+  "failed": [],
   "guard": {
     "lakera_enabled": false,
     "lakera_available": false,

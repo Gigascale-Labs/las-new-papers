@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-13T23:04:40+00:00",
+  "generated_at": "2026-12-15T03:54:53+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -30,10 +30,10 @@
     "anchor_count": 20
   },
   "counts": {
-    "fetched": 435,
+    "fetched": 446,
     "unseen": 425,
-    "screened": 231,
-    "relevant": 27,
+    "screened": 237,
+    "relevant": 28,
     "kept": 23,
     "anchors": 20
   },
@@ -6709,9 +6709,155 @@
       "similarity": 0.8842,
       "nearest_anchor_id": "2503.13395",
       "nearest_anchor_title": "Causal Emergence 2.0: Quantifying emergent complexity",
-      "similarity_rank": 194,
-      "relevant": null,
-      "screen_reason": "",
+      "similarity_rank": 196,
+      "relevant": false,
+      "screen_reason": "Generative modeling with quantum priors. Machine learning methods, no population effects.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.18591",
+      "title": "Bias in Quantized MLLMs: Abstention Shifts and Output Instability",
+      "authors": [
+        "Satya Uday Sanku",
+        "Zaima Zarnaz",
+        "Ian Cody Koratsky",
+        "Kunwoo Park",
+        "Seungbae Kim"
+      ],
+      "published": "2026-12-09T15:14:38Z",
+      "updated": "2026-12-09T15:14:38Z",
+      "url": "https://arxiv.org/abs/2612.18591",
+      "similarity": 0.9289,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 13,
+      "relevant": false,
+      "screen_reason": "Bias behavior in single quantized multimodal model.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17494",
+      "title": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
+      "authors": [
+        "Kushan Mehta",
+        "Andrew Swerdlow",
+        "Sepideh Setayeshfar",
+        "David Rahn"
+      ],
+      "published": "2026-12-09T19:25:08Z",
+      "updated": "2026-12-09T19:25:08Z",
+      "url": "https://arxiv.org/abs/2612.17494",
+      "similarity": 0.9212,
+      "nearest_anchor_id": "2604.10290",
+      "nearest_anchor_title": "AI Organizations are More Effective but Less Aligned than Individual Agents",
+      "similarity_rank": 20,
+      "relevant": true,
+      "screen_reason": "Population-level code review governance at scale: 400k+ PRs, steering autonomous decisions across teams.",
+      "on_topic": false,
+      "topic_reason": "Describes one deployed AI code-review tool at a single company, not population-scale dynamics.",
+      "significance": 1,
+      "novelty": 2,
+      "one_sentence": "Describes Roblox's AI code review agent platform that reviews pull requests at scale with configurable team-specific standards and autonomous merge guardrails.Reports metrics on review volume, engineer acceptance rate, and latency/cost improvements from the serving stack.",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.18595",
+      "title": "Poisoned Keys or Erased Weights? Gradient-Free Auditing of LLM Unlearning",
+      "authors": [
+        "Adrian Catalan"
+      ],
+      "published": "2026-12-09T01:08:38Z",
+      "updated": "2026-12-09T01:08:38Z",
+      "url": "https://arxiv.org/abs/2612.18595",
+      "similarity": 0.9127,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 48,
+      "relevant": false,
+      "screen_reason": "Unlearning audit method for single models; not population-level phenomena.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.17495",
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "authors": [
+        "Dongkeun Yoon",
+        "Sagnik Das",
+        "Wei Zhu",
+        "Shabnam Ghadar",
+        "Peng Tang"
+      ],
+      "published": "2026-12-09T19:32:27Z",
+      "updated": "2026-12-09T19:32:27Z",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "similarity": 0.9039,
+      "nearest_anchor_id": "2512.02682",
+      "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+      "similarity_rank": 86,
+      "relevant": false,
+      "screen_reason": "Environment synthesis for single agent training, not population phenomena.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.18601",
+      "title": "Privacy and Release Size in Synthetic Data: Optimal Disclosure Power",
+      "authors": [
+        "Ruiming Min",
+        "Xiaotong Shen"
+      ],
+      "published": "2026-12-09T22:30:34Z",
+      "updated": "2026-12-09T22:30:34Z",
+      "url": "https://arxiv.org/abs/2612.18601",
+      "similarity": 0.9007,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 100,
+      "relevant": false,
+      "screen_reason": "Synthetic data privacy criterion, not multi-agent systems or populations.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.19168",
+      "title": "Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee",
+      "authors": [
+        "Orkhan Javadli",
+        "Anni Zimina",
+        "Javad Javadov"
+      ],
+      "published": "2026-12-09T05:31:22Z",
+      "updated": "2026-12-09T05:31:22Z",
+      "url": "https://arxiv.org/abs/2612.19168",
+      "similarity": 0.8898,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 160,
+      "relevant": false,
+      "screen_reason": "Prompt injection detection: single model security defense",
       "on_topic": null,
       "topic_reason": "",
       "significance": null,
@@ -6720,22 +6866,8 @@
       "kept": false
     }
   ],
-  "problems": [
-    "screening batch 2/8 failed (25 paper(s) unscreened): call 1.2 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 3/8 failed (25 paper(s) unscreened): call 1.3 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 4/8 failed (25 paper(s) unscreened): call 1.4 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 5/8 failed (25 paper(s) unscreened): call 1.5 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 6/8 failed (25 paper(s) unscreened): call 1.6 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 7/8 failed (25 paper(s) unscreened): call 1.7 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "screening batch 8/8 failed (25 paper(s) unscreened): call 1.8 (screen): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
-    "no judgements returned; falling back to the screen's verdicts",
-    "2612.14393: question extraction failed (call 3 (2612.14393): failed twice: OpenRouter error: This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.)"
-  ],
-  "failed": [
-    "the judging call returned nothing for 1 paper(s); sent the screen's picks unranked",
-    "every question call failed; 1 paper(s) sent without questions"
-  ],
+  "problems": [],
+  "failed": [],
   "guard": {
     "lakera_enabled": false,
     "lakera_available": false,
