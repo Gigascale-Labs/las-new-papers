@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-15T04:15:44+00:00",
+  "generated_at": "2026-12-16T03:02:17+00:00",
   "config": {
     "categories": [
       "cs.MA",
@@ -30,9 +30,9 @@
     "anchor_count": 20
   },
   "counts": {
-    "fetched": 207,
+    "fetched": 208,
     "unseen": 207,
-    "screened": 200,
+    "screened": 207,
     "relevant": 7,
     "kept": 7,
     "anchors": 20
@@ -5262,23 +5262,182 @@
       "novelty": null,
       "one_sentence": "",
       "kept": false
+    },
+    {
+      "arxiv_id": "2612.23070",
+      "title": "Joint Token Reduction and Resource Allocation for Collaborative Vision Transformer Inference over Wireless Edge Networks",
+      "authors": [
+        "Luyan Xu",
+        "Xianke Qiang",
+        "Zheng Chang",
+        "Geyong Min"
+      ],
+      "published": "2026-12-12T16:00:01Z",
+      "updated": "2026-12-12T16:00:01Z",
+      "url": "https://arxiv.org/abs/2612.23070",
+      "similarity": 0.8572,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 175,
+      "relevant": false,
+      "screen_reason": "Single model inference distribution; device-edge partitioning, not populations.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.19978",
+      "title": "A Novel Node-based Modulo-K Clustering Tree for Automatic Traffic Incident Classification",
+      "authors": [
+        "Carol H. M. Wong",
+        "Henry Y. T. Ngan",
+        "Nelson H. C. Yung",
+        "Alan Wee-Chung Liew"
+      ],
+      "published": "2026-12-12T14:08:30Z",
+      "updated": "2026-12-12T14:08:30Z",
+      "url": "https://arxiv.org/abs/2612.19978",
+      "similarity": 0.8375,
+      "nearest_anchor_id": "2605.13860",
+      "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+      "similarity_rank": 195,
+      "relevant": false,
+      "screen_reason": "Traffic anomaly classification method, not multi-agent dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.20261",
+      "title": "Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays",
+      "authors": [
+        "Mingchen Wang",
+        "Bo Zhang",
+        "Zhiyuan Fu",
+        "Shuo Zhang"
+      ],
+      "published": "2026-12-12T21:42:30Z",
+      "updated": "2026-12-12T21:42:30Z",
+      "url": "https://arxiv.org/abs/2612.20261",
+      "similarity": 0.8331,
+      "nearest_anchor_id": "2605.13860",
+      "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+      "similarity_rank": 196,
+      "relevant": false,
+      "screen_reason": "Audio processing model, single-task domain application.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.20031",
+      "title": "Amortized Generalized Degrees of Freedom for Total Variation Denoising",
+      "authors": [
+        "Tobias Eklund",
+        "David Eklund"
+      ],
+      "published": "2026-12-12T15:14:25Z",
+      "updated": "2026-12-12T15:14:25Z",
+      "url": "https://arxiv.org/abs/2612.20031",
+      "similarity": 0.8284,
+      "nearest_anchor_id": "2409.10568",
+      "nearest_anchor_title": "On the limits of agency in agent-based models",
+      "similarity_rank": 197,
+      "relevant": false,
+      "screen_reason": "Parameter selection algorithm, not population-scale systems.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.20247",
+      "title": "Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention",
+      "authors": [
+        "Lovejeet Matharu"
+      ],
+      "published": "2026-12-12T21:09:49Z",
+      "updated": "2026-12-12T21:09:49Z",
+      "url": "https://arxiv.org/abs/2612.20247",
+      "similarity": 0.8262,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 198,
+      "relevant": false,
+      "screen_reason": "Monocular depth estimation, single vision task.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.20022",
+      "title": "Bringing Wireless Lookahead to Open-Ear Active Noise Control",
+      "authors": [
+        "Freddy Yifei Liu",
+        "Kuang Yuan",
+        "Justin Chan",
+        "Swarun Kumar"
+      ],
+      "published": "2026-12-12T15:06:24Z",
+      "updated": "2026-12-12T15:06:24Z",
+      "url": "https://arxiv.org/abs/2612.20022",
+      "similarity": 0.826,
+      "nearest_anchor_id": "2510.22422",
+      "nearest_anchor_title": "Group size effects and collective misalignment in LLM multi-agent systems",
+      "similarity_rank": 199,
+      "relevant": false,
+      "screen_reason": "Noise control system design, not agent population dynamics.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
+    },
+    {
+      "arxiv_id": "2612.20243",
+      "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
+      "authors": [
+        "Greg Bisbjerg",
+        "Lauren Dominello",
+        "Patrick Li",
+        "Douglas McDonough",
+        "Steven Qian",
+        "Alhassan S. Yasin"
+      ],
+      "published": "2026-12-12T21:02:55Z",
+      "updated": "2026-12-12T21:02:55Z",
+      "url": "https://arxiv.org/abs/2612.20243",
+      "similarity": 0.8244,
+      "nearest_anchor_id": "2602.16136",
+      "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+      "similarity_rank": 200,
+      "relevant": false,
+      "screen_reason": "Medical imaging segmentation, single task application.",
+      "on_topic": null,
+      "topic_reason": "",
+      "significance": null,
+      "novelty": null,
+      "one_sentence": "",
+      "kept": false
     }
   ],
-  "problems": [
-    "judging call failed: call 2 (judge): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
-    "no judgements returned; falling back to the screen's verdicts",
-    "2612.19882: question extraction failed (call 3 (2612.19882): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.20152: question extraction failed (call 3 (2612.20152): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.20037: question extraction failed (call 3 (2612.20037): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.19943: question extraction failed (call 3 (2612.19943): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.19576: question extraction failed (call 3 (2612.19576): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.19843: question extraction failed (call 3 (2612.19843): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)",
-    "2612.19513: question extraction failed (call 3 (2612.19513): failed twice: OpenRouter error: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.)"
-  ],
-  "failed": [
-    "the judging call returned nothing for 7 paper(s); sent the screen's picks unranked",
-    "every question call failed; 7 paper(s) sent without questions"
-  ],
+  "problems": [],
+  "failed": [],
   "guard": {
     "lakera_enabled": false,
     "lakera_available": false,
